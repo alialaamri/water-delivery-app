@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="facebook_app_id">1731867598080557</string>
+    <string name="fb_login_protocol_scheme">fb1731867598080557</string>
+    <string name="facebook_client_token">6ac011a518b1a8080acc0cc35200708a</string>
+    <string name="app_name">Suqya</string>
+</resources>
